@@ -2,7 +2,7 @@
 
 
 ## Hardver is szoftver specifikációk
-Modell: Raspberry Pi 4
+**Modell: Raspberry Pi 4**
 * CPU: 1.5GHz quad-core ARM Cortex-A72
 * RAM: 4GB LPDDR4
 * GPU: VideoCore VI graphics, H.265 (4kp60) & H.264 (1080p60) decode, H264 (1080p30) encode, OpenGL ES 1.1, 2.0, 3.0 graphics
