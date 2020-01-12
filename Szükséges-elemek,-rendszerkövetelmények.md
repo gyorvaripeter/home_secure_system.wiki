@@ -1,4 +1,4 @@
-## Szükséges elemek + képek
+## Szükséges elemek
 
 
 ## Hardver is szoftver specifikációk
