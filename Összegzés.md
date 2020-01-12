@@ -1,1 +1,1 @@
-## Összegzés, tanulságok, lezárás
+## Összegzés, tanulságok, felmerült problémák, lezárás
