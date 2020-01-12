@@ -1,0 +1,1 @@
+## Összegzés, tanulságok, lezárás
