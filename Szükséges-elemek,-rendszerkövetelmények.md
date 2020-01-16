@@ -1,7 +1,7 @@
 ## Szükséges elemek
 
 
-## Hardver is szoftver specifikációk
+## Hardver és szoftver specifikációk
 **Modell: Raspberry Pi 4**
 * CPU: 1.5GHz quad-core ARM Cortex-A72
 * RAM: 4GB LPDDR4
