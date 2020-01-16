@@ -1,1 +1,0 @@
-## Összegzés, tanulságok, felmerült problémák, lezárás
