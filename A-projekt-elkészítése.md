@@ -1,10 +1,10 @@
-## Első lépés: Rasbian frissítése a legújabb verzióra
+## 1. lépés: Rasbian frissítése a legújabb verzióra
 
 Nyissa meg a terminált és frissítse a raspberry pi csomaglistáját:
 
 `sudo apt-get update && sudo apt-get upgrade && sudo rpi-update`
 
-## Második lépés: A swap méret növelése
+## 2. lépés: A swap méret növelése
 
 A swap egy fájl a lemezen, amely "túlcsordulási" RAM-területként szolgál. Alapértelmezés szerint a raspberry pi swap mérete 100 MB, ami túlságosan kicsi, ami miatt az OpenCV telepítésekor a folyamat feleslegesen omlik össze. Ezt elkerülendő, növelnünk kell a swap méretet.
 
@@ -18,7 +18,7 @@ A swap méret növeléséhez nyissa meg a hozzá tartozó fájlt:
 
  `CONF_SWAPSIZE=2048`
 
-## Harmadik lépés: Eszközök és könyvtárak telepítése az OpenCV-hez
+## 3. lépés: Eszközök és könyvtárak telepítése az OpenCV-hez
 
 Ez a lépés kb. 10 percet vesz igénybe.
 
@@ -34,7 +34,7 @@ Ez a lépés kb. 10 percet vesz igénybe.
 
 `sudo apt-get install libatlas-base-dev gfortran`
 
-## Negyedik lépés: Python3 és pip3 telepítése
+## 4. lépés: Python3 és pip3 telepítése
 
 Ha a Python nincs feltelepítve, a következő paranccsal telepítheti:
 
@@ -42,7 +42,7 @@ Ha a Python nincs feltelepítve, a következő paranccsal telepítheti:
 
 `sudo apt-get install python3-pip`
 
-## Ötödik lépés: OpenCV 4.1.0 forráskód megszerzése
+## 5. lépés: OpenCV 4.1.0 forráskód megszerzése
 
 Le kell töltenie és ki kell csomagolnia a következőket:
 
@@ -56,13 +56,13 @@ Le kell töltenie és ki kell csomagolnia a következőket:
 
 A hivatalos weboldalon megtalálhatók a legutóbbi kiadások.
 
-## Hatodik lépés: Numpy telepítése
+## 6. lépés: Numpy telepítése
 
 A Numpy, a Pythonban való műveletek rendezésére való
 
 `sudo pip3 install numpy`
 
-## Hetedik lépés: OpenCV fordítása
+## 7. lépés: OpenCV fordítása
 
 Ehhez a lépéshez készítenie kell egy build mappát, ahova az összes fájl kerül.
 
@@ -84,7 +84,7 @@ Ehhez a lépéshez készítenie kell egy build mappát, ahova az összes fájl k
 
 Ha az OpenCV egy másik verzióját szeretné telepíteni, frissítse az elérési útvonalakat ennek megfelelően.
 
-## Nyolcadik lépés: OpenCV buildelése
+## 8. lépés: OpenCV buildelése
 
 Ez a legfontosabb lépés, és akár 3 órát is igénybe vehet. A Raspberry Pi mind a négy magjának használatához írja be a következőt:
 
@@ -92,7 +92,7 @@ Ez a legfontosabb lépés, és akár 3 órát is igénybe vehet. A Raspberry Pi 
 
 Győződjön meg arról, hogy a Raspberry Pi hiba nélkül elvégzi ezt a lépést.
 
-## Kilencedik lépés: OpenCV telepítése
+## 9. lépés: OpenCV telepítése
 
 Végül, telepítse az OpenCV-t.
 
@@ -102,7 +102,7 @@ Ha minden hiba nélkül történik, akkor újraindíthatja a rendszert.
 
 `sudo reboot`
 
-## Tizedik lépés: OpenCV ellenőrzése
+## 10. lépés: OpenCV ellenőrzése
 
 Nyissa meg a python konzolt és importálja be a könyvtárat.
 
