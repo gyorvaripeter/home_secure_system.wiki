@@ -108,6 +108,6 @@ Nyissa meg a python konzolt és importálja be a könyvtárat.
 
 "KÉP HELYE"
 
-
+[Medium.com](https://medium.com/)
 
 
