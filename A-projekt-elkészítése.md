@@ -107,6 +107,4 @@ Ha minden hiba nélkül történik, akkor újraindíthatja a rendszert.
 Nyissa meg a python konzolt és importálja be a könyvtárat.
 
 
-[Medium.com](https://medium.com/)
-
 
