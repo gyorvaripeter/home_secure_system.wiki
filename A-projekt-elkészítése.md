@@ -1,6 +1,6 @@
 ## Működése
 
-A hálózati feszültséghez való csatlakoztatás után, a LED-fények tesztje után kerül üzemképes állapotba maga a rendszer.
+A hálózati feszültséghez való csatlakoztatás, valamint a LED-fények tesztje után kerül üzemképes állapotba maga a rendszer.
 
 ## 1. lépés: Rasbian frissítése a legújabb verzióra
 
