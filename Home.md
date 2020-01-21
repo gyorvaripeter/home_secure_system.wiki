@@ -7,7 +7,9 @@ A Raspberry Pi egy bankkártya méretű, egyetlen áramköri lapra integrált, e
 
 ## Felmerült problémák
 
+
 ## Tanulságok
 
-## Továbbfejlesztési lehetőségek
 
+## Továbbfejlesztési lehetőségek
+Mint minden projekt, ez sem tekinthető késznek, hiszen mindig van hova fejlődni. Email helyett a rendszer küldhetne inkább sms-t a tulajdonosnak. Az arc azonosításához több kamerát is használhatnánk. 
