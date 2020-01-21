@@ -106,7 +106,7 @@ Ha minden hiba nélkül történik, akkor újraindíthatja a rendszert.
 
 Nyissa meg a python konzolt és importálja be a könyvtárat.
 
-"KÉP HELYE"
+![](https://nlc.p3k.hu/uploads/2019/01/kecske-800x450.jpg)
 
 [Medium.com](https://medium.com/)
 
