@@ -6,6 +6,6 @@ Manuális kamera indítás OpenCV-vel:
 
 `python pi_face_recognition.py --cascade haarcascade_frontalface_default.xml --encodings encodings.pickle`
 
-![](https://github.com/gyorvaripeter/home_secure_system/blob/master/Picture/p1.jpg)
+![](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p1.jpg)
 
-![](https://github.com/gyorvaripeter/home_secure_system/blob/master/Picture/p2.jpg)
+![](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p2.jpg)
