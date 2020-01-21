@@ -1,4 +1,4 @@
-## Szükséges elemek
+## Felhasznált elemek
 
 
 ## Hardver és szoftver specifikációk
