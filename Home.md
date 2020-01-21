@@ -1,8 +1,5 @@
 ## Néhány szó a projektről
-Házi biztonsági rendszer Raspberry Pi-vel. A program egy kamera segítségével észleli a bejárati ajtóhoz érkező személyt. Ha ennek a bizonyos személynek az arca nem szerepel a rendszer adatbázisában, a program sms-t küldd a ház tulajdonosának telefonjára, mellékelve egy képpel. Más esetben, ha a személy szerepel a nyilvántartásban, a rendszer kinyitja a zárat.
-
-## Miért választottuk ezt
-
+Házi biztonsági rendszer Raspberry Pi-vel. A program egy kamera segítségével észleli a bejárati ajtóhoz érkező személyt. Ha ennek a bizonyos személynek az arca nem szerepel a rendszer adatbázisában, a program emailt küldd a ház tulajdonosának, mellékelve egy képpel. Más esetben, ha a személy szerepel a nyilvántartásban, a rendszer kinyitja a zárat.
 
 ## Mi az a Raspberry
 
