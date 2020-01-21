@@ -110,5 +110,5 @@ Ha minden hiba nélkül történik, akkor újraindíthatja a rendszert.
 
 Nyissa meg a python konzolt és importálja be a könyvtárat.
 
-
+![](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p3.PNG)
 
