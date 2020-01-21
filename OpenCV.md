@@ -1,7 +1,3 @@
-## Működése
-
-A hálózati feszültséghez való csatlakoztatás, valamint a LED-fények tesztje után kerül üzemképes állapotba maga a rendszer.
-
 ## 1. lépés: Rasbian frissítése a legújabb verzióra
 
 Nyissa meg a terminált és frissítse a raspberry pi csomaglistáját:
