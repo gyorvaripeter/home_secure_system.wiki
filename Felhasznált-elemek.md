@@ -17,7 +17,7 @@ Fém nyomógomb
 ![Fém nyomógomb](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p7.png)
 
 
-## Hardver és szoftver specifikációk
+## Hardver specifikációk
 **Modell: Raspberry Pi 4**
 * CPU: 1.5GHz quad-core ARM Cortex-A72
 * RAM: 4GB LPDDR4
@@ -28,3 +28,17 @@ Fém nyomógomb
 * USB: 2× USB 3.0 és 2× USB 2.0 portok
 * HDMI: 2 × micro-HDMI ports (1 × 4kp60 or 2 × 4kp30)
 * Tápellátás: USB-C csatlakozón 5V 3A-ig 
+
+**RPi IR-CUT Kamera**
+* Méret: 31mm x 32mm
+* 5MP OV5647 szenzor
+* GPIOról vezérelhető
+* Ki- és bekapcsolható IR szűrő
+* Dual IR reflektor
+* Kamera:
+- CCD méret : 1/4inch
+- Rekesz (F) : 1.8
+- Fókusztávolság: 3.6mm állítható
+- Látómező: 75.7 fok
+- Szenzor legjobb felbontás: 1080p
+
