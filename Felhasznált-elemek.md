@@ -1,20 +1,21 @@
 ## Felhasznált elemek
 
-![Raspberry Pi 4 model B 4GB](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p4.png)
-
 Raspberry Pi 4 model B 4GB
 
-![Breadboard](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p5.png)
+![Raspberry Pi 4 model B 4GB](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p4.png)
 
 Breadboard
 
-![RPi IR-CUT Kamera](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p6.png)
+![Breadboard](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p5.png)
 
 RPi IR-CUT Kamera
 
-![Fém nyomógomb](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p7.png)
+![RPi IR-CUT Kamera](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p6.png)
 
 Fém nyomógomb
+
+![Fém nyomógomb](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p7.png)
+
 
 ## Hardver és szoftver specifikációk
 **Modell: Raspberry Pi 4**
