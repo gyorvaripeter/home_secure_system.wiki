@@ -2,13 +2,13 @@ Először is szükségünk van egy dataset mappára amiben arconként külön ma
 
 Nyissa meg az "encode_faces.py" fájlt.
 
-`# A szukseges csomagok importalasa`
-`from imutils import paths`
-`import face_recognition`
-`import argparse`
-`import pickle`
-`import cv2`
-`import os`
+`# A szukseges csomagok importalasa
+from imutils import paths
+import face_recognition
+import argparse
+import pickle
+import cv2
+import os`
 
 `# Az argument parser konstrualasa`
 `ap = argparse.ArgumentParser()`
