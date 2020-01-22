@@ -4,20 +4,6 @@ Raspberry Pi 4 model B 4GB
 
 ![Raspberry Pi 4 model B 4GB](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p4.png)
 
-Breadboard
-
-![Breadboard](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p5.png)
-
-RPi IR-CUT Kamera
-
-![RPi IR-CUT Kamera](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p6.png)
-
-Fém nyomógomb
-
-![Fém nyomógomb](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p7.png)
-
-
-## Hardver specifikációk
 **Modell: Raspberry Pi 4**
 * CPU: 1.5GHz quad-core ARM Cortex-A72
 * RAM: 4GB LPDDR4
@@ -28,6 +14,14 @@ Fém nyomógomb
 * USB: 2× USB 3.0 és 2× USB 2.0 portok
 * HDMI: 2 × micro-HDMI ports (1 × 4kp60 or 2 × 4kp30)
 * Tápellátás: USB-C csatlakozón 5V 3A-ig 
+
+Breadboard
+
+![Breadboard](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p5.png)
+
+RPi IR-CUT Kamera
+
+![RPi IR-CUT Kamera](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p6.png)
 
 **RPi IR-CUT Kamera**
 * Méret: 31mm x 32mm
@@ -41,4 +35,13 @@ Fém nyomógomb
 - Fókusztávolság: 3.6mm állítható
 - Látómező: 75.7 fok
 - Szenzor legjobb felbontás: 1080p
+
+Fém nyomógomb
+
+![Fém nyomógomb](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p7.png)
+
+
+
+
+
 
