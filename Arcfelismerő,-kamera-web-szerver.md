@@ -1,11 +1,3 @@
-Miután feszültség alá helyeztük a rendszert a következő parancs fut le:
-
-`sudo nano .bashrc`
-
-Ami az alábbi folyamatokat hajtja végre:
-
-![](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p8.PNG)
-
 Először is szükségünk van egy dataset mappára amiben arconként külön mappában tároljuk a hozzájuk tartozó képeket.
 
 Nyissa meg az "encode_faces.py" fájlt.
