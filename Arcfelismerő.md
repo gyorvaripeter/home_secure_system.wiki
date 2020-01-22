@@ -211,14 +211,13 @@ Ezután téglalapokat rajzolunk minden arc köré, a személy nevével feltünte
     cv2.flip(frame,1)
     key = cv2.waitKey(1) & 0xFF
 
-    # ha a q-gomb lenyomasra kerul befejezodik a folyamat
     if known:
         break
 
     # fps szamlalo frissites
     fps.update()
 
-A dobozok és a szöveg kirajzolása után megjelenítjük a képet és ellenőrizzük, hogy lenyomják-e a kilépő („q”) gombot. Az FPS számlálót is frissítjük.
+A dobozok és a szöveg kirajzolása után megjelenítjük a képet. Az FPS számlálót is frissítjük.
 
 Végül tegyünk egy kis rendet és írjuk a teljesítménydiagnosztikát a terminálra:
 
