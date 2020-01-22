@@ -1,3 +1,7 @@
+Mindig ezzel kell kezdeni:
+
+`sudo apt-get install`
+
 Face trainelés:
 
 `python encode_faces.py --dataset dataset --encodings encodings.pickle --detection-method hog`
