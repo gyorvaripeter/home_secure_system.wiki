@@ -12,5 +12,3 @@
 * USB: 2× USB 3.0 és 2× USB 2.0 portok
 * HDMI: 2 × micro-HDMI ports (1 × 4kp60 or 2 × 4kp30)
 * Tápellátás: USB-C csatlakozón 5V 3A-ig 
-
-## Rendszerkövetelmények
