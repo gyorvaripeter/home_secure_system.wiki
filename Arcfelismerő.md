@@ -222,14 +222,14 @@ A dobozok és a szöveg kirajzolása után megjelenítjük a képet és ellenőr
 
 Végül tegyünk egy kis rendet és írjuk a teljesítménydiagnosztikát a terminálra:
 
-   # idozito es az fps szamlalo megallitasa, kiirasa
-   fps.stop()
-   print("[INFO] elasped time: {:.2f}".format(fps.elapsed()))
-   print("[INFO] approx. FPS: {:.2f}".format(fps.fps()))
+     # idozito es az fps szamlalo megallitasa, kiirasa
+     fps.stop()
+     print("[INFO] elasped time: {:.2f}".format(fps.elapsed()))
+     print("[INFO] approx. FPS: {:.2f}".format(fps.fps()))
 
-   # egy kis tisztitas
-   cv2.destroyAllWindows()
-   vs.stop()
+     # egy kis tisztitas
+     cv2.destroyAllWindows()
+     vs.stop()
 
 
 
