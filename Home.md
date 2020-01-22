@@ -1,5 +1,7 @@
 ## Néhány szó a projektről
-Házi biztonsági rendszer Raspberry Pi-vel. A program egy kamera segítségével észleli a bejárati ajtóhoz érkező személyt. Ha ennek a bizonyos személynek az arca nem szerepel a rendszer adatbázisában, a program emailt küldd a ház tulajdonosának, mellékelve egy képpel. Más esetben, ha a személy szerepel a nyilvántartásban, a rendszer kinyitja a zárat.
+
+Házi biztonsági rendszer Raspberry Pi-vel. Csengetés után a program egy kamera segítségével észleli a bejárati ajtónál álló személyt. Ha ennek a bizonyos személynek az arca nem szerepel a rendszer adatbázisában, a program emailt küldd a ház tulajdonosának, mellékelve egy képpel. Más esetben, ha a személy szerepel a nyilvántartásban, a rendszer kinyitja a zárat.
+A kamera élő képe elérhető az alábbi weboldalon: [mikroelektro.ngrok.io](http://mikroelektro.ngrok.io/)
 
 ## Mi az a Raspberry
 
@@ -9,4 +11,11 @@ A Raspberry Pi egy bankkártya méretű, egyetlen áramköri lapra integrált, e
 
 
 ## Továbbfejlesztési lehetőségek
-Mint minden projekt, ez sem tekinthető késznek, hiszen mindig van hova fejlődni. Email helyett a rendszer küldhetne inkább sms-t a tulajdonosnak. Az arc azonosításához több kamerát is használhatnánk. 
+
+* SMS email helyett
+* Több kamera a hálózatban (beltéri, kültéri)
+* Mozgásérzékelős riasztó rendszer
+* Mobilapp
+* Mágneses zár (LED-ek helyett)
+* Biztonság fokozása a felismerés szintjén
+* Kialakítás fejlesztése
