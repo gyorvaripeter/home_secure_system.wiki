@@ -27,7 +27,9 @@ A gomb megnyomására elindul a button.py:
 
 Mindig ezzel kell kezdeni:
 
-`sudo apt-get install`
+`sudo apt-get upgrade`
+
+`sudo apt-get update`
 
 Face trainelés:
 
