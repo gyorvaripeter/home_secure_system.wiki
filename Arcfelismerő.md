@@ -56,7 +56,7 @@ Innentől kezdve az adatbázis minden egyes arcát átléptetjük:
 
 `# Lepteti a kep eleresi utjat`
 
-`for (i, imagePath) in enumerate(imagePaths):`
+    `for (i, imagePath) in enumerate(imagePaths):`
 
     `# Kitorli a szemely nevet a kep eleresi utjabol`
 
