@@ -9,6 +9,7 @@ A Raspberry Pi egy bankkártya méretű, egyetlen áramköri lapra integrált, e
 
 ## Tanulságok
 
+Számos új dolgot ismertünk meg amíg ezzel a projekttel foglalkoztunk. Korábban sosem foglalkoztunk Raspberry-vel, ezért ennek ismeretét is el kellett sajátítanunk az alapoktól kezdve. Hasonló cipőben jártunk a GitHubbal is. Rengeteg időt kellett rászánnunk, hogy megtanuljuk az eszközök, a programok és a weboldalak használatát.
 
 ## Továbbfejlesztési lehetőségek
 
