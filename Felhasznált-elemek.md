@@ -1,6 +1,6 @@
 ## Felhasznált elemek
 
-Raspberry Pi 4 model B 4GB
+**Raspberry Pi 4 model B 4GB**
 
 ![Raspberry Pi 4 model B 4GB](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p4.png)
 
@@ -15,11 +15,11 @@ Raspberry Pi 4 model B 4GB
 * HDMI: 2 × micro-HDMI ports (1 × 4kp60 or 2 × 4kp30)
 * Tápellátás: USB-C csatlakozón 5V 3A-ig 
 
-Breadboard
+**Breadboard**
 
 ![Breadboard](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p5.png)
 
-RPi IR-CUT Kamera
+**RPi IR-CUT Kamera**
 
 ![RPi IR-CUT Kamera](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p6.png)
 
@@ -30,17 +30,27 @@ RPi IR-CUT Kamera
 * Ki- és bekapcsolható IR szűrő
 * Dual IR reflektor
 * Kamera:
-- CCD méret : 1/4inch
-- Rekesz (F) : 1.8
+- CCD méret: 1/4inch
+- Rekesz (F): 1.8
 - Fókusztávolság: 3.6mm állítható
 - Látómező: 75.7 fok
 - Szenzor legjobb felbontás: 1080p
 
-Fém nyomógomb
+**Fém nyomógomb**
 
 ![Fém nyomógomb](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p7.png)
 
-
+* Fúrási lyuk átmérője: 16mm
+* Kapcsoló besorolása: 3A / 250VDC
+* Kapcsoló kontaktok: 1 NO, 1 NC
+* Anyag: Krómozott sárgaréz
+* Kategória: IP40/IP67
+* Érintkező ellenállás: < 50 Mohm
+* Szigetelési ellenállás: > 1000 Mohm
+* Hőfok: -20 C - +55 C
+* Panel vastagság: 1-13mm
+* Üzemi nyomás: 1.5 - 2.5 N
+* Lámpa névleges feszültsége: 6V
 
 
 
