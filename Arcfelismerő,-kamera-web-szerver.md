@@ -230,5 +230,118 @@ Végül tegyünk egy kis rendet és írjuk a teljesítménydiagnosztikát a term
      cv2.destroyAllWindows()
      vs.stop()
 
+## Web szerver készítés
 
+Az alábbi kód a python szkript (appCam.py), amelyet web-szerverünkön kell használni:
 
+     from flask import Flask, render_template, Response
+     app = Flask(__name__)
+
+     # Raspberry Pi kamera modul (picamera csomag szukseges)
+     from camera_pi import Camera
+     import time
+
+     @app.route("/")
+     def index():
+         timeNow = time.asctime( time.localtime(time.time()) )
+    
+         templateData = {
+           'time': timeNow
+         }
+         return render_template('index.html', **templateData)
+    
+     @app.route('/camera')
+     def cam():
+         """Video streaming home page."""
+         timeNow = time.asctime( time.localtime(time.time()) )
+         templateData = {
+           'time': timeNow
+         }
+         return render_template('camera.html', **templateData)
+     def gen(camera):
+         """Video streaming generator function."""
+         while True:
+             frame = camera.get_frame()
+             yield (b'--frame\r\n'
+                    b'Content-Type: image/jpeg\r\n\r\n' + frame + b'\r\n')
+     @app.route('/video_feed')
+     def video_feed():
+         """Video streaming route. Put this in the src attribute of an img tag."""
+         return Response(gen(Camera()),
+                         mimetype='multipart/x-mixed-replace; boundary=frame')
+     if __name__ == '__main__':
+         app.run(host='0.0.0.0', port =80, debug=True, threaded=True)
+
+Mit csinál a fenti kód:
+
+A kódban az első lépés az, hogy az érzékelőből adatokat olvasunk a `getDHTdata()` függvény segítségével. Ezután a tényleges idő beolvasása a rendszerből. A rendelkezésre álló adatokkal a szkript visszatér a weboldalra (index.html): idő, temp és hum.
+
+Minden alkalommal, amikor valaki „rákattint” a „/” -ra, azaz a weboldal főoldalára (index.html), GET-kérés készül;
+
+Ezenkívül egy „/ camera” oldalt is meg lehet hívni, amikor a felhasználó látni szeretné a video streamet. Ebben az esetben az utolsó lépésben bemutatott 3 útvonalat meghívják és a `camera.html` fájl megjelenítésre kerül.
+
+Nézzük meg az index.html, camera.html és style.css fájlokat, amelyeket felületünk felépítéséhez használunk:
+
+     <!doctype html>
+     <html>
+
+     <head>
+         <title>Home secure Live Streaming</title>
+         <link rel="stylesheet" href='../static/style.css'/>
+     </head>
+
+     <body>
+         <h3> Home secure Live Streaming ==> <a href="/camera" class="button">LIVE</a></h3>
+         <hr>
+    
+         <p> @2020 Developed by Daniel, Peter</p>
+     </body>
+
+     </html>
+
+A fenti kód az index.html fájból való, ami a camWebServer/templates mappában található.
+Az alábbi kód pedig a camera.html fájból való, ami az index.html mellett található.
+
+    <html>
+      <head>
+        <title>Home secure Live Streaming</title>
+        <link rel="stylesheet" href='../static/style.css'/>
+        <style>
+        body {
+            text-align: center;
+        }
+        </style>
+      </head>
+      <body>
+        <h1>Home secure Live Streaming</h1>
+        <h3><img src="{{ url_for('video_feed') }}" width="80%"></h3>
+        <h3>{{ time }}</h3>
+        <hr>
+        <h3> Return to main page ==> <a href="/"class="button">RETURN</a></h3>  
+        <hr>
+        <p> @2020 Developed by Daniel, Peter</p>
+      </body>
+    </html>
+
+Az alábbi kód a style.css fájból való ami a camWebServer/static mappában található és a weboldal megjelenéséért felel.
+
+    body{
+        background: blue;
+        color: yellow;
+        padding:1%
+    }
+    .button {
+        font: bold 15px Arial;
+        text-decoration: none;
+        background-color: #EEEEEE;
+        color: #333333;
+        padding: 2px 6px 2px 6px;
+        border-top: 1px solid #CCCCCC;
+        border-right: 1px solid #333333;
+        border-bottom: 1px solid #333333;
+        border-left: 1px solid #CCCCCC;
+    }
+
+Mindezek után futtassa a python parancsfájlt a terminálon:
+
+`sudo python3 appCam2.py`
