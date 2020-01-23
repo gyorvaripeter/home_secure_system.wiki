@@ -42,7 +42,3 @@ Manuális kamera indítás OpenCV-vel:
 Videó stream és felvétel elindítása:
 
 `raspivid -o - -t 0 -hf -vf -w 1080 -h 768 -fps 20 | ./split.o | cvlc -vvv stream:///dev/stdin --sout '#standard{access=http,mux=ts,dst=8160}' :demux=h264`
-
-![](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p1.jpg)
-
-![](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p2.jpg)
