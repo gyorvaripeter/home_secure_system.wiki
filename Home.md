@@ -20,3 +20,7 @@ Számos új dolgot ismertünk meg amíg ezzel a projekttel foglalkoztunk. Koráb
 * Mágneses zár (LED-ek helyett)
 * Biztonság fokozása a felismerés szintjén
 * Kialakítás fejlesztése
+
+![](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p1.jpg)
+
+![](https://github.com/gyorvaripeter/home_secure_system/blob/master/Pictures/p2.jpg)
